@@ -1,0 +1,9 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Naqla signed printer registry",
+  "description": "registry.json holds this envelope. `payload` is base64 JSON: {kind, schema_version, sequence, generated_at, drivers[]}; each driver follows driver.schema.json.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema", "algorithm", "payload", "signature"],
+  "properties": {"schema": {"enum": [1]}, "algorithm": {"enum": ["rsa-3072-sha256"]}, "payload": {"type": "string", "minLength": 1}, "signature": {"type": "string", "minLength": 1}}
+}

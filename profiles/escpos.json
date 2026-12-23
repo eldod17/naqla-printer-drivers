@@ -1,0 +1,13 @@
+{
+  "protocol": "escpos",
+  "description": "Receipt printers",
+  "media_types": [
+    "receipt",
+    "continuous",
+    "gap",
+    "mark"
+  ],
+  "calibration": [],
+  "printer_drawn_barcodes": [],
+  "status_reply": true
+}

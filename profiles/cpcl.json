@@ -1,0 +1,12 @@
+{
+  "protocol": "cpcl",
+  "description": "Mobile label printers",
+  "media_types": [
+    "gap",
+    "mark",
+    "continuous"
+  ],
+  "calibration": [],
+  "printer_drawn_barcodes": [],
+  "status_reply": false
+}

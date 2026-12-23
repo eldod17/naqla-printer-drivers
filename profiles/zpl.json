@@ -1,0 +1,20 @@
+{
+  "protocol": "zpl",
+  "description": "Zebra and compatible label printers",
+  "media_types": [
+    "gap",
+    "mark",
+    "continuous"
+  ],
+  "calibration": [
+    "gap",
+    "mark"
+  ],
+  "printer_drawn_barcodes": [
+    "code128",
+    "ean13",
+    "ean8",
+    "upca"
+  ],
+  "status_reply": true
+}
